@@ -10,11 +10,11 @@
 
 [LP周知文書2016](https://h-oooka.github.io/shuchibunsho/old/2016_LPgas_sh.pdf)
 
-[溶断・周知文書2016](https://h-oooka.github.io/shuchibunsho/old/2016_yodan_sh (2).pdf)
+[溶断・周知文書2016-2](https://h-oooka.github.io/shuchibunsho/old/2016_yodan_sh (2).pdf)
 
 [溶断・周知文書2016](https://h-oooka.github.io/shuchibunsho/old/2016_yodan_sh.pdf)
 
-[溶断・周知文書2017](https://h-oooka.github.io/shuchibunsho/old/2017_LPgas_sh.pdf)
+[LP周知文書2017](https://h-oooka.github.io/shuchibunsho/old/2017_LPgas_sh.pdf)
 
 [溶断・周知文書2017](https://h-oooka.github.io/shuchibunsho/old/2017_yodan_sh.pdf)
 
